@@ -7,10 +7,6 @@
   An agentic RAG system for financial documents with a modern web app, built to scale from demo mode to full LangGraph-powered analysis.
 </p>
 
-<p align="center">
-  <a href="https://youtu.be/6lSDO5A-Eds">Demo Video</a> ·
-  <a href="https://youtu.be/AZFCZrfKrAs">Architecture Video</a>
-</p>
 
 ### What this project is
 
@@ -18,41 +14,7 @@ FinSight is an end-to-end, agentic Retrieval-Augmented Generation (RAG) system d
 
 This repo is intentionally organized to support two operating modes. In “full mode,” the LangGraph pipeline runs with external LLM and embedding providers to enable end-to-end document analysis. In “demo mode,” the application can run without API keys so that core product functionality (spaces, storage, uploads, chat UI, websockets, navigation) remains usable while the AI endpoints return a consistent “API key expired” response. This makes it easy to deploy a stable demo environment while keeping the architecture intact for later activation.
 
-### Demo videos
 
-<div align="center">
-  <div>
-    <iframe
-      width="840"
-      height="472"
-      src="https://www.youtube.com/embed/6lSDO5A-Eds"
-      title="FinSight Demo"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen
-    ></iframe>
-  </div>
-
-  <br />
-
-  <div>
-    <iframe
-      width="840"
-      height="472"
-      src="https://www.youtube.com/embed/AZFCZrfKrAs"
-      title="FinSight Architecture"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen
-    ></iframe>
-  </div>
-
-  <br />
-
-<a href="https://youtu.be/6lSDO5A-Eds">Demo Video</a> ·
-<a href="https://youtu.be/AZFCZrfKrAs">Architecture Video</a>
-
-</div>
 
 ### High-level architecture
 
